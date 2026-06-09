@@ -1,0 +1,10 @@
+tap "nikitabobko/tap"
+
+cask "ghostty"
+cask "font-jetbrains-mono-nerd-font"
+cask "visual-studio-code"
+cask "google-japanese-ime"
+cask "espanso"
+cask "google-chrome"
+cask "karabiner-elements"
+cask "nikitabobko/tap/aerospace"

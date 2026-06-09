@@ -1,0 +1,7 @@
+font-family = JetBrainsMono Nerd Font
+font-size = 14
+theme = dark:catppuccin-mocha,light:catppuccin-latte
+fullscreen = non-native
+background-opacity = 0.85
+window-padding-x = 8
+window-padding-y = 8
